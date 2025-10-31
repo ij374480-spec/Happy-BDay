@@ -1,0 +1,28 @@
+@keyframes sparkle {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.HappyBirthday::before {
+  content: "🎉 Happy Birthday! 🎂";
+  font-family: 'My Bestie', cursive;
+  font-size: 3.5em;
+  font-weight: 700;
+  text-align: center;
+  display: block;
+  background: linear-gradient(90deg, #ff69b4, #ffc107, #ff69b4, #c2185b);
+  background-size: 300% 300%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: sparkle 3s ease infinite;
+  text-shadow: 0 0 10px rgba(255, 105, 180, 0.6), 
+               0 0 20px rgba(255, 192, 203, 0.6);
+  margin-top: 40px;
+}
